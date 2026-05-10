@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Goodshots Disclaimer — Important information about how to use the Goodshots app." />
+<title>Disclaimer — Goodshots</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 768 768'%3E%3Cpath fill='%23FF4D00' d='M621.5,185.48c-23.92-14.35-66.42-35.64-123.61-43.09-20.04-2.61-72.72-7.54-135.89,11.61-53.85,16.32-88.88,42.13-115.15,61.85,0,0-88.13,62.82-134.25,163.13-10.39,22.6-22.71,49.42-29.8,88.01-12.77,69.53.59,127.49,10.6,159.34,7.14-27.87,20.79-68.37,48.3-111.43,0,0,23.56-36.88,53.3-65.9,84.3-82.28,218.75-94.9,246.12-97.06,60.13-55.49,120.25-110.97,180.38-166.46'/%3E%3Ccircle fill='%23FF4D00' cx='563.66' cy='499.55' r='126.78'/%3E%3C/svg%3E">
+
+<style>
+  :root {
+    --black: #0a0a0a;
+    --ink: #111111;
+    --paper: #ffffff;
+    --bone: #f4f4f0;
+    --line: #1a1a1a;
+    --muted: #9a9a9a;
+    --orange: #FF4D00;
+    --display: 'Anton', 'Impact', sans-serif;
+    --body: 'Inter Tight', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--body);
+    background: var(--paper);
+    color: var(--black);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: var(--orange); color: var(--paper); }
+  a { color: inherit; text-decoration: none; }
+
+  /* NAV */
+  .nav {
+    padding: 18px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--paper);
+    border-bottom: 1px solid var(--black);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .nav-logo {
+    font-family: var(--display);
+    font-size: 26px;
+    letter-spacing: 0.5px;
+    color: var(--black);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo-mark {
+    width: 32px; height: 32px;
+    flex-shrink: 0;
+    color: var(--orange);
+    transition: transform 0.4s ease;
+  }
+  .nav-logo:hover .logo-mark { transform: rotate(-12deg); }
+  .nav-back {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 10px 18px;
+    border: 2px solid var(--black);
+    transition: all 0.2s;
+  }
+  .nav-back:hover {
+    background: var(--black);
+    color: var(--paper);
+  }
+
+  /* CONTENT */
+  .legal-content {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 80px 32px 120px;
+  }
+
+  .legal-eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .legal-eyebrow::before {
+    content: '';
+    width: 24px; height: 1px;
+    background: var(--orange);
+  }
+
+  .legal-content h1 {
+    font-family: var(--display);
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 0.95;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    letter-spacing: -1px;
+  }
+
+  .legal-content .updated {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+
+  .legal-content .legal-entity {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--ink);
+    padding-bottom: 32px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--black);
+    line-height: 1.7;
+  }
+  .legal-content .legal-entity strong {
+    font-family: var(--body);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .legal-content .intro {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    color: var(--ink);
+    padding-left: 20px;
+    border-left: 3px solid var(--orange);
+  }
+
+  .legal-content h2 {
+    font-family: var(--display);
+    font-size: clamp(24px, 3vw, 32px);
+    margin: 56px 0 20px;
+    text-transform: uppercase;
+    letter-spacing: -0.3px;
+    line-height: 1.05;
+    padding-top: 24px;
+    border-top: 1px solid var(--black);
+  }
+  .legal-content h2:first-of-type {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .legal-content h3 {
+    font-family: var(--display);
+    font-size: 19px;
+    margin: 28px 0 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    color: var(--ink);
+  }
+
+  .legal-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+    color: var(--ink);
+  }
+
+  .legal-content ul {
+    list-style: none;
+    margin: 0 0 20px 0;
+    padding: 0;
+  }
+  .legal-content ul li {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink);
+    padding: 6px 0 6px 22px;
+    position: relative;
+  }
+  .legal-content ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 14px;
+    width: 8px;
+    height: 2px;
+    background: var(--orange);
+  }
+
+  .legal-content em { font-style: italic; color: var(--ink); }
+  .legal-content strong { font-weight: 700; }
+  .legal-content a {
+    color: var(--black);
+    border-bottom: 1px solid var(--orange);
+    font-weight: 600;
+  }
+  .legal-content a:hover { color: var(--orange); }
+
+  .legal-content .legal-note {
+    background: var(--bone);
+    border-left: 4px solid var(--orange);
+    padding: 20px 24px;
+    margin: 32px 0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .legal-content .legal-disclaimer-footer {
+    margin-top: 64px;
+    padding: 28px 32px;
+    background: var(--bone);
+    border: 1px solid var(--black);
+    font-size: 13px;
+    line-height: 1.65;
+    font-style: italic;
+    color: var(--ink);
+  }
+
+  .legal-content .contact-block {
+    margin-top: 48px;
+    padding: 32px;
+    background: var(--black);
+    color: var(--paper);
+  }
+  .legal-content .contact-block h3 {
+    color: var(--orange);
+    margin-top: 0;
+    margin-bottom: 12px;
+  }
+  .legal-content .contact-block p {
+    color: var(--paper);
+    margin-bottom: 6px;
+    font-family: var(--mono);
+    font-size: 14px;
+  }
+  .legal-content .contact-block a {
+    color: var(--paper);
+    border-bottom-color: var(--orange);
+  }
+  .legal-content .contact-block a:hover { color: var(--orange); }
+
+  /* FOOTER */
+  footer {
+    background: var(--black);
+    color: var(--paper);
+    padding: 60px 32px 32px;
+  }
+  .footer-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #2a2a2a;
+  }
+  .footer-brand {
+    font-family: var(--display);
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .footer-logo-mark {
+    width: 52px; height: 52px;
+    color: var(--orange);
+    flex-shrink: 0;
+  }
+  .footer-tagline {
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 320px;
+    line-height: 1.5;
+  }
+  .footer-col h4 {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 20px;
+  }
+  .footer-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .footer-col a {
+    font-size: 14px;
+    color: var(--paper);
+    transition: color 0.2s;
+  }
+  .footer-col a:hover { color: var(--orange); }
+  .footer-bottom {
+    padding-top: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  @media (max-width: 768px) {
+    .nav { padding: 14px 20px; }
+    .nav-logo { font-size: 22px; }
+    .logo-mark { width: 28px; height: 28px; }
+    .nav-back { font-size: 11px; padding: 8px 14px; }
+    .legal-content { padding: 48px 20px 80px; }
+    .legal-content h2 { margin-top: 40px; padding-top: 20px; }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .footer-brand { font-size: 36px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <svg class="logo-mark" viewBox="0 0 768 768" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path fill="currentColor" d="M621.5,185.48c-23.92-14.35-66.42-35.64-123.61-43.09-20.04-2.61-72.72-7.54-135.89,11.61-53.85,16.32-88.88,42.13-115.15,61.85,0,0-88.13,62.82-134.25,163.13-10.39,22.6-22.71,49.42-29.8,88.01-12.77,69.53.59,127.49,10.6,159.34,7.14-27.87,20.79-68.37,48.3-111.43,0,0,23.56-36.88,53.3-65.9,84.3-82.28,218.75-94.9,246.12-97.06,60.13-55.49,120.25-110.97,180.38-166.46"/>
+      <circle fill="currentColor" cx="563.66" cy="499.55" r="126.78"/>
+    </svg>
+    <span>GOODSHOTS</span>
+  </a>
+  <a href="index.html" class="nav-back">← Back to Home</a>
+</nav>
+
+<main class="legal-content">
+  <div class="legal-eyebrow">Legal</div>
+  <h1>Disclaimer</h1>
+  <div class="updated">Last updated: May 2026</div>
+  <div class="legal-entity">
+    <strong>Operated by:</strong> Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;)<br>
+    <strong>ABN:</strong> 60 641 616 792<br>
+    <strong>Email:</strong> <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>
+  </div>
+  <div class="intro">
+    This Disclaimer (&ldquo;Disclaimer&rdquo;) applies to your use of the Goodshots mobile application (&ldquo;the App&rdquo;), operated by Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;) (ABN 60 641 616 792). By accessing or using the App, you acknowledge that you have read, understood, and agree to the terms of this Disclaimer. This Disclaimer should be read in conjunction with our Privacy Policy and Terms of Use.
+  </div>
+
+  <h2>1. Beta Version</h2>
+  <p>The App is currently provided as a pre-release beta version (&ldquo;Beta&rdquo;). You acknowledge and agree that:</p>
+  <ul>
+    <li>The App is provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis and may contain bugs, errors, defects, or incomplete functionality</li>
+    <li>Features may be added, changed, suspended, or removed at any time without notice</li>
+    <li>The App may experience downtime, instability, or interruptions to service</li>
+    <li>Accounts, statistics, points, rankings, content, and other data created during the Beta may be reset, lost, or permanently deleted at the end of the Beta period or otherwise without notice</li>
+    <li>The App is provided free of charge during the Beta. The full release version will not be entirely free, and access to certain features will require a paid subscription or one-time purchase</li>
+    <li>You should not rely on the App for any critical, time-sensitive, or consequential purpose during the Beta</li>
+  </ul>
+  <p>To the maximum extent permitted by law, we accept no liability for any loss, damage, or inconvenience caused by your use of the Beta version of the App. Your use of the Beta is at your own risk.</p>
+  <div class="legal-note"><em>Nothing in this section excludes, restricts, or modifies any consumer guarantees, rights, or remedies that you may have under the Australian Consumer Law or other applicable laws which cannot be lawfully excluded.</em></div>
+
+  <h2>2. General Information Only</h2>
+  <p>The App is a social media platform for basketball enthusiasts. All content, features, and information provided through the App are for general informational and entertainment purposes only. Nothing in the App constitutes:</p>
+  <ul>
+    <li>Professional sporting, coaching, or athletic training advice</li>
+    <li>Medical, health, or fitness advice</li>
+    <li>Legal, financial, or professional advice of any kind</li>
+  </ul>
+  <p>You should seek appropriate professional advice before acting on any information obtained through the App.</p>
+
+  <h2>3. User-Generated Content</h2>
+  <p>The App allows users to upload, share, and interact with user-generated content, including but not limited to photographs, videos, statistics, and comments. We do not:</p>
+  <ul>
+    <li>Endorse, verify, or guarantee the accuracy, completeness, or reliability of any user-generated content</li>
+    <li>Accept responsibility for the views, opinions, or claims expressed by users</li>
+    <li>Guarantee that any user profiles, statistics, or claimed achievements are accurate or truthful</li>
+  </ul>
+  <p>You rely on user-generated content at your own risk. We reserve the right, but are not obligated, to remove content that violates our Terms of Use.</p>
+
+  <h2>4. Ranking System and Automated Decisions</h2>
+  <p>The App features a point-based ranking system and leaderboards that are generated algorithmically. You acknowledge and agree that:</p>
+  <ul>
+    <li>Rankings, points, and leaderboard positions are calculated by an automated algorithm and may not accurately reflect a user&rsquo;s true skill, ability, or performance level</li>
+    <li>We do not guarantee the accuracy, fairness, or completeness of the ranking system</li>
+    <li>Rankings should not be relied upon for scouting, recruitment, selection, or any consequential decisions regarding a player&rsquo;s sporting career</li>
+    <li>The algorithm may be updated, modified, or recalibrated at any time without prior notice</li>
+  </ul>
+  <p>For information about how automated decisions are made and your rights in relation to them, please refer to our Privacy Policy.</p>
+
+  <h2>5. Player Verification</h2>
+  <p>The App may offer a player verification feature. Verification indicates only that a user has completed our verification process. It does not constitute:</p>
+  <ul>
+    <li>An endorsement or certification of a user&rsquo;s identity, skill level, or character</li>
+    <li>A guarantee that the verified user&rsquo;s profile information is accurate or complete</li>
+    <li>A professional accreditation, scouting assessment, or talent evaluation of any kind</li>
+  </ul>
+
+  <h2>6. Third-Party Links and Services</h2>
+  <p>The App may contain links to third-party websites, services, or resources that are not owned or controlled by us. Unless expressly stated otherwise, such as in connection with official partnerships, sponsorships, or collaborations, we:</p>
+  <ul>
+    <li>Have no control over, and assume no responsibility for, the content, privacy practices, or policies of any third-party websites or services</li>
+    <li>Do not endorse or make any representations about third-party websites, services, or any information, software, or other products or materials found there</li>
+  </ul>
+  <p>Where we do engage in official partnerships or collaborations with third parties, any endorsement or association will be clearly identified. Even in such cases, your interactions with that third party&rsquo;s products, services, or platforms remain governed by their own terms and policies, and we accept no liability for their actions, omissions, or practices.</p>
+  <p>Your interactions with third-party services are governed solely by that third party&rsquo;s terms and policies.</p>
+
+  <h2>7. No Guarantee of Availability</h2>
+  <p>The App is provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis. We do not warrant that:</p>
+  <ul>
+    <li>The App will be uninterrupted, secure, or error-free</li>
+    <li>Any defects or errors will be corrected in a timely manner</li>
+    <li>The App or the servers that make it available are free of viruses or other harmful components</li>
+    <li>User data, content, or rankings will be preserved in the event of a system failure or outage</li>
+  </ul>
+
+  <h2>8. Limitation of Liability</h2>
+  <p>To the maximum extent permitted by applicable law, including the Australian Consumer Law (Schedule 2 of the Competition and Consumer Act 2010 (Cth)):</p>
+  <ul>
+    <li>Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;), his employees, agents, and affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of or in connection with your use of, or inability to use, the App</li>
+    <li>Our total aggregate liability for any claims arising from or related to the App shall not exceed the amount you have paid to us (if any) in the twelve (12) months preceding the claim</li>
+  </ul>
+  <div class="legal-note"><em>Nothing in this Disclaimer excludes, restricts, or modifies any consumer guarantee, right, or remedy conferred on you by the Competition and Consumer Act 2010 (Cth) or any other applicable law that cannot be excluded, restricted, or modified by agreement.</em></div>
+
+  <h2>9. Age Restriction</h2>
+  <p>The App is intended for users aged 16 years and over. By using the App, you represent and warrant that you are at least 16 years of age. If you are under 16, you must not access or use the App. We reserve the right to terminate accounts where we reasonably believe the user does not meet this age requirement.</p>
+
+  <h2>10. Intellectual Property</h2>
+  <p>The Goodshots name, logo, branding, and all original content within the App (excluding user-generated content) are the intellectual property of Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;). You may not reproduce, distribute, or create derivative works from our intellectual property without our prior written consent.</p>
+  <p>User-generated content remains the property of the respective user, subject to the licence granted to us under our Terms of Use.</p>
+
+  <h2>11. Governing Law</h2>
+  <p>This Disclaimer is governed by and construed in accordance with the laws of the State of Victoria, Australia. You irrevocably submit to the exclusive jurisdiction of the courts of Victoria and any courts that may hear appeals from those courts in respect of any proceedings relating to this Disclaimer.</p>
+
+  <h2>12. Changes to This Disclaimer</h2>
+  <p>We may update this Disclaimer from time to time. Any changes will be effective when we post the revised Disclaimer within the App. Your continued use of the App after any changes constitutes your acceptance of the updated Disclaimer. We encourage you to review this Disclaimer periodically.</p>
+
+  <h2>13. Contact Us</h2>
+  <p>If you have any questions or concerns about this Disclaimer, please contact us at:</p>
+
+  <div class="contact-block">
+    <h3>Goodshots Basketball</h3>
+    <p>ABN: 60 641 616 792</p>
+    <p>Email: <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a></p>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <svg class="footer-logo-mark" viewBox="0 0 768 768" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="currentColor" d="M621.5,185.48c-23.92-14.35-66.42-35.64-123.61-43.09-20.04-2.61-72.72-7.54-135.89,11.61-53.85,16.32-88.88,42.13-115.15,61.85,0,0-88.13,62.82-134.25,163.13-10.39,22.6-22.71,49.42-29.8,88.01-12.77,69.53.59,127.49,10.6,159.34,7.14-27.87,20.79-68.37,48.3-111.43,0,0,23.56-36.88,53.3-65.9,84.3-82.28,218.75-94.9,246.12-97.06,60.13-55.49,120.25-110.97,180.38-166.46"/>
+            <circle fill="currentColor" cx="563.66" cy="499.55" r="126.78"/>
+          </svg>
+          <span>GOODSHOTS</span>
+        </div>
+        <p class="footer-tagline">Where every bucket counts. Track, verify, climb.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="mailto:goodshots.basketball@gmail.com">Email Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 GOODSHOTS. ALL RIGHTS RESERVED.</span>
+      <span>BUILT IN MELBOURNE · BETA COMING SOON</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

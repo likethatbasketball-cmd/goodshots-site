@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Goodshots Privacy Policy — How we collect, use, and protect your personal information." />
+<title>Privacy Policy — Goodshots</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 768 768'%3E%3Cpath fill='%23FF4D00' d='M621.5,185.48c-23.92-14.35-66.42-35.64-123.61-43.09-20.04-2.61-72.72-7.54-135.89,11.61-53.85,16.32-88.88,42.13-115.15,61.85,0,0-88.13,62.82-134.25,163.13-10.39,22.6-22.71,49.42-29.8,88.01-12.77,69.53.59,127.49,10.6,159.34,7.14-27.87,20.79-68.37,48.3-111.43,0,0,23.56-36.88,53.3-65.9,84.3-82.28,218.75-94.9,246.12-97.06,60.13-55.49,120.25-110.97,180.38-166.46'/%3E%3Ccircle fill='%23FF4D00' cx='563.66' cy='499.55' r='126.78'/%3E%3C/svg%3E">
+
+<style>
+  :root {
+    --black: #0a0a0a;
+    --ink: #111111;
+    --paper: #ffffff;
+    --bone: #f4f4f0;
+    --line: #1a1a1a;
+    --muted: #9a9a9a;
+    --orange: #FF4D00;
+    --display: 'Anton', 'Impact', sans-serif;
+    --body: 'Inter Tight', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--body);
+    background: var(--paper);
+    color: var(--black);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: var(--orange); color: var(--paper); }
+  a { color: inherit; text-decoration: none; }
+
+  /* NAV */
+  .nav {
+    padding: 18px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--paper);
+    border-bottom: 1px solid var(--black);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .nav-logo {
+    font-family: var(--display);
+    font-size: 26px;
+    letter-spacing: 0.5px;
+    color: var(--black);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo-mark {
+    width: 32px; height: 32px;
+    flex-shrink: 0;
+    color: var(--orange);
+    transition: transform 0.4s ease;
+  }
+  .nav-logo:hover .logo-mark { transform: rotate(-12deg); }
+  .nav-back {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 10px 18px;
+    border: 2px solid var(--black);
+    transition: all 0.2s;
+  }
+  .nav-back:hover {
+    background: var(--black);
+    color: var(--paper);
+  }
+
+  /* CONTENT */
+  .legal-content {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 80px 32px 120px;
+  }
+
+  .legal-eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .legal-eyebrow::before {
+    content: '';
+    width: 24px; height: 1px;
+    background: var(--orange);
+  }
+
+  .legal-content h1 {
+    font-family: var(--display);
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 0.95;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    letter-spacing: -1px;
+  }
+
+  .legal-content .updated {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+
+  .legal-content .legal-entity {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--ink);
+    padding-bottom: 32px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--black);
+    line-height: 1.7;
+  }
+  .legal-content .legal-entity strong {
+    font-family: var(--body);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .legal-content .intro {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    color: var(--ink);
+    padding-left: 20px;
+    border-left: 3px solid var(--orange);
+  }
+
+  .legal-content h2 {
+    font-family: var(--display);
+    font-size: clamp(24px, 3vw, 32px);
+    margin: 56px 0 20px;
+    text-transform: uppercase;
+    letter-spacing: -0.3px;
+    line-height: 1.05;
+    padding-top: 24px;
+    border-top: 1px solid var(--black);
+  }
+  .legal-content h2:first-of-type {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .legal-content h3 {
+    font-family: var(--display);
+    font-size: 19px;
+    margin: 28px 0 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    color: var(--ink);
+  }
+
+  .legal-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+    color: var(--ink);
+  }
+
+  .legal-content ul {
+    list-style: none;
+    margin: 0 0 20px 0;
+    padding: 0;
+  }
+  .legal-content ul li {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink);
+    padding: 6px 0 6px 22px;
+    position: relative;
+  }
+  .legal-content ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 14px;
+    width: 8px;
+    height: 2px;
+    background: var(--orange);
+  }
+
+  .legal-content em { font-style: italic; color: var(--ink); }
+  .legal-content strong { font-weight: 700; }
+  .legal-content a {
+    color: var(--black);
+    border-bottom: 1px solid var(--orange);
+    font-weight: 600;
+  }
+  .legal-content a:hover { color: var(--orange); }
+
+  .legal-content .legal-note {
+    background: var(--bone);
+    border-left: 4px solid var(--orange);
+    padding: 20px 24px;
+    margin: 32px 0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .legal-content .legal-disclaimer-footer {
+    margin-top: 64px;
+    padding: 28px 32px;
+    background: var(--bone);
+    border: 1px solid var(--black);
+    font-size: 13px;
+    line-height: 1.65;
+    font-style: italic;
+    color: var(--ink);
+  }
+
+  .legal-content .contact-block {
+    margin-top: 48px;
+    padding: 32px;
+    background: var(--black);
+    color: var(--paper);
+  }
+  .legal-content .contact-block h3 {
+    color: var(--orange);
+    margin-top: 0;
+    margin-bottom: 12px;
+  }
+  .legal-content .contact-block p {
+    color: var(--paper);
+    margin-bottom: 6px;
+    font-family: var(--mono);
+    font-size: 14px;
+  }
+  .legal-content .contact-block a {
+    color: var(--paper);
+    border-bottom-color: var(--orange);
+  }
+  .legal-content .contact-block a:hover { color: var(--orange); }
+
+  /* FOOTER */
+  footer {
+    background: var(--black);
+    color: var(--paper);
+    padding: 60px 32px 32px;
+  }
+  .footer-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #2a2a2a;
+  }
+  .footer-brand {
+    font-family: var(--display);
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .footer-logo-mark {
+    width: 52px; height: 52px;
+    color: var(--orange);
+    flex-shrink: 0;
+  }
+  .footer-tagline {
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 320px;
+    line-height: 1.5;
+  }
+  .footer-col h4 {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 20px;
+  }
+  .footer-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .footer-col a {
+    font-size: 14px;
+    color: var(--paper);
+    transition: color 0.2s;
+  }
+  .footer-col a:hover { color: var(--orange); }
+  .footer-bottom {
+    padding-top: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  @media (max-width: 768px) {
+    .nav { padding: 14px 20px; }
+    .nav-logo { font-size: 22px; }
+    .logo-mark { width: 28px; height: 28px; }
+    .nav-back { font-size: 11px; padding: 8px 14px; }
+    .legal-content { padding: 48px 20px 80px; }
+    .legal-content h2 { margin-top: 40px; padding-top: 20px; }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .footer-brand { font-size: 36px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <svg class="logo-mark" viewBox="0 0 768 768" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path fill="currentColor" d="M621.5,185.48c-23.92-14.35-66.42-35.64-123.61-43.09-20.04-2.61-72.72-7.54-135.89,11.61-53.85,16.32-88.88,42.13-115.15,61.85,0,0-88.13,62.82-134.25,163.13-10.39,22.6-22.71,49.42-29.8,88.01-12.77,69.53.59,127.49,10.6,159.34,7.14-27.87,20.79-68.37,48.3-111.43,0,0,23.56-36.88,53.3-65.9,84.3-82.28,218.75-94.9,246.12-97.06,60.13-55.49,120.25-110.97,180.38-166.46"/>
+      <circle fill="currentColor" cx="563.66" cy="499.55" r="126.78"/>
+    </svg>
+    <span>GOODSHOTS</span>
+  </a>
+  <a href="index.html" class="nav-back">← Back to Home</a>
+</nav>
+
+<main class="legal-content">
+  <div class="legal-eyebrow">Legal</div>
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: May 2026</div>
+  <div class="legal-entity">
+    <strong>Operated by:</strong> Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;)<br>
+    <strong>ABN:</strong> 60 641 616 792<br>
+    <strong>Email:</strong> <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>
+  </div>
+  <div class="intro">
+    Goodshots (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) is committed to protecting your personal information and handling it in accordance with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs). This Privacy Policy explains how we collect, use, disclose, store, and otherwise manage your personal information when you access or use our mobile application and related services (the &ldquo;Platform&rdquo;).
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>Where our Platform is accessible to users located outside of Australia, we also have regard to applicable data protection laws in those jurisdictions, including the General Data Protection Regulation (GDPR) for users in the European Economic Area and the California Consumer Privacy Act (CCPA) for users in California, United States.</p>
+  <p>By creating an account or using the Platform, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with our practices, please do not use the Platform.</p>
+
+  <h2>2. Beta Version and Data Handling</h2>
+  <p>The Platform is currently provided as a pre-release beta version (&ldquo;Beta&rdquo;). During the Beta period, our data handling practices may differ in the following ways:</p>
+  <ul>
+    <li>We may collect additional diagnostic information, crash reports, performance metrics, and usage analytics to help identify and resolve issues</li>
+    <li>We may contact you (using the email address you registered with) to request feedback, bug reports, or to invite you to participate in Beta surveys or testing activities</li>
+    <li>We may review user accounts and content more closely than we would in a stable release, in order to test moderation tools and identify abuse patterns</li>
+    <li>Our data handling practices, retention periods, and security measures may evolve as the Platform develops, and this Privacy Policy will be updated to reflect material changes</li>
+    <li>Personal information, account data, statistics, content, and other user data created during the Beta may be deleted, reset, or migrated at the end of the Beta period; we will provide reasonable notice before any such reset where practicable</li>
+    <li>You should not upload sensitive information to the Beta unless you accept the increased risks associated with pre-release software</li>
+  </ul>
+  <p>Your rights under the Privacy Act 1988 (Cth), the GDPR, and the CCPA continue to apply during the Beta. You may exercise those rights in accordance with Section 15 of this Policy.</p>
+
+  <h2>3. Who We Are</h2>
+  <p>The Platform is operated by Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;), ABN 60 641 616 792. We are the data controller of your personal information and are responsible for determining the purposes and means of processing your data.</p>
+
+  <h2>4. Information We Collect</h2>
+  <p>We only collect personal information that is reasonably necessary for, or directly related to, the functions and activities of the Platform. We do not collect personal information unless it is required to deliver our services to you.</p>
+  <h3>4.1 Information You Provide</h3>
+  <p>When you register for an account, use the Platform&rsquo;s features, or communicate with us, you may provide us with the following types of personal information:</p>
+  <ul>
+    <li>Name and username</li>
+    <li>Email address</li>
+    <li>Password (securely hashed using industry-standard methods &mdash; we never store or have access to your password in plain text)</li>
+    <li>Payment details (processed securely by our authorised third-party payment processors &mdash; we do not store your credit card or payment card details on our systems)</li>
+    <li>Identity verification documents (used solely for age verification and player status verification purposes, and securely deleted after verification is complete)</li>
+    <li>Basketball-related activity, including match results, competition participation, and ranking data</li>
+    <li>Photos, videos, and other user-generated content you choose to upload</li>
+    <li>Communications you send to us, including support enquiries and feedback</li>
+  </ul>
+  <h3>4.2 Information Collected Automatically</h3>
+  <p>When you access or use the Platform, certain information is collected automatically, including:</p>
+  <ul>
+    <li>Device and system information (such as device type, operating system, and unique device identifiers)</li>
+    <li>IP address</li>
+    <li>Usage and interaction data (such as features accessed, pages viewed, and session duration)</li>
+    <li>Location data (only if you have enabled location services on your device &mdash; you may disable this at any time through your device settings)</li>
+  </ul>
+  <h3>4.3 Information from Other Users</h3>
+  <p>We may receive limited information about you from other users of the Platform, for example through:</p>
+  <ul>
+    <li>Match verification scans submitted by another player to confirm a competition result involving you</li>
+    <li>Invitations to private leagues or competitions sent by other users</li>
+    <li>Reports or complaints submitted by other users regarding content or conduct</li>
+  </ul>
+
+  <h2>5. Sensitive Information</h2>
+  <p>Under the Privacy Act 1988 (Cth), certain categories of personal information are classified as &ldquo;sensitive information&rdquo; and attract additional protections. These categories include biometric data, racial or ethnic origin, health information, and related matters.</p>
+  <p>Some data we collect may be considered sensitive, including:</p>
+  <ul>
+    <li>Identity verification documents (such as a driver&rsquo;s licence, passport, or proof of age card), which may contain photographs or other identifying information. These documents are collected solely for the purpose of age verification.</li>
+    <li>Media content (photos and videos) that identifies individuals.</li>
+  </ul>
+  <p>We only collect sensitive information where you have provided consent and where the collection is reasonably necessary to provide our services. We do not collect health information, biometric data, racial or ethnic origin data, or any other category of sensitive information beyond what is listed above.</p>
+  <p>Sensitive information is subject to enhanced protections, including restricted access, encryption, and prompt deletion where it is no longer required.</p>
+
+  <h2>6. How and Why We Use Your Information</h2>
+  <p>We only use your personal information for purposes you would reasonably expect, or where we have obtained your consent. Our processing of your personal information is based on one or more of the following grounds:</p>
+  <ul>
+    <li><strong>Consent:</strong> You have given us clear consent to process your personal information for a specific purpose.</li>
+    <li><strong>Contractual necessity:</strong> Processing is necessary to provide you with the services you have requested and to fulfil our obligations under our Terms of Service.</li>
+    <li><strong>Legitimate interests:</strong> Processing is necessary for our legitimate business interests (such as improving the Platform, ensuring security, and preventing fraud).</li>
+    <li><strong>Legal obligation:</strong> Processing is necessary to comply with applicable laws, regulations, or enforceable governmental requests.</li>
+  </ul>
+  <h3>6.1 Specific Purposes</h3>
+  <p>We use your personal information to:</p>
+  <ul>
+    <li>Create and manage your account, verify your identity and age, and enable access to the Platform&rsquo;s features.</li>
+    <li>Provide our core services, including facilitating basketball competitions and challenges, processing match verification scans between players, maintaining leaderboards and rankings, and enabling participation in private leagues and competitions.</li>
+    <li>Display user-generated content, including photos, videos, and match results, in accordance with the social features of the Platform.</li>
+    <li>Process payments for premium features or competition entry fees through our authorised payment processors.</li>
+    <li>Maintain the safety, security, and integrity of the Platform, including detecting and preventing fraud, abuse, or violations of our Terms of Service.</li>
+    <li>Improve the Platform&rsquo;s features, functionality, and performance through usage analysis and feedback.</li>
+    <li>Communicate with you regarding service updates, competition results, match verifications, league invitations, and support enquiries.</li>
+    <li>Send promotional or marketing communications, which you may opt out of at any time.</li>
+    <li>Comply with applicable laws, regulations, legal processes, or enforceable governmental requests.</li>
+  </ul>
+
+  <h2>7. How We Share Your Information</h2>
+  <p>We do not rent or sell any personal information to any third party. We only share your information in the limited circumstances described below.</p>
+  <h3>7.1 Public and Social Features</h3>
+  <p>The Platform includes social features. Information visible to other users of the Platform may include your username and profile details, match results and competition rankings, photos, videos, and other content you choose to upload, and location data attached to posts (only where you choose to share your location). You are responsible for the content you choose to share publicly.</p>
+  <h3>7.2 Service Providers and Data Processors</h3>
+  <p>We engage trusted third-party service providers to help us operate and support the Platform. These providers act as data processors on our behalf and include:</p>
+  <ul>
+    <li>Backend infrastructure and application hosting providers (including Base44)</li>
+    <li>Cloud storage and database providers</li>
+    <li>Payment processors</li>
+    <li>Analytics tools</li>
+  </ul>
+  <p>These providers may store and process your personal information on our behalf. They are contractually required to follow our instructions, implement appropriate security measures, and handle your information in accordance with applicable privacy laws.</p>
+  <h3>7.3 Legal Disclosure</h3>
+  <p>We may disclose your personal information where required or authorised by law, including to comply with applicable laws, enforce our Terms of Service, prevent harm, or respond to lawful requests from law enforcement.</p>
+  <h3>7.4 De-identified and Aggregated Data</h3>
+  <p>We may use aggregated, de-identified data (which cannot reasonably be used to identify you) for analytics, research, and service improvement.</p>
+
+  <h2>8. Data Retention</h2>
+  <p>We retain your personal information only for as long as is reasonably necessary to fulfil the purposes for which it was collected. Your personal information is retained for as long as you maintain an active account on the Platform. If you choose to delete your account, all personal data associated with your account will be permanently deleted from our active systems.</p>
+  <p>Following account deletion, certain data may be retained for a limited period where required by law, for the resolution of disputes, or in secure system backups and logs (purged in accordance with our retention schedule and in any event no longer than 12 months after account deletion).</p>
+
+  <h2>9. Security</h2>
+  <p>We take the security of your personal information seriously and have implemented a range of technical and organisational measures to safeguard it. These include:</p>
+  <ul>
+    <li>Encryption of your data both during transmission and while stored on our systems</li>
+    <li>Access controls that restrict data access to authorised personnel only, based on the principle of least privilege</li>
+    <li>Secure hashing of passwords using industry-standard methods</li>
+    <li>Ongoing monitoring, vulnerability testing, and security assessments of our systems</li>
+    <li>Input validation and protective measures to guard against common security threats</li>
+  </ul>
+  <p>While no method of electronic storage or transmission is completely secure, we are committed to continuously reviewing and improving our security practices to protect your information.</p>
+
+  <h2>10. Data Breach Notification</h2>
+  <p>We maintain a data breach response plan to ensure that any breach of personal information is handled promptly and in accordance with our legal obligations. In the event of a data breach involving your personal information that is likely to result in serious harm, we will take immediate steps to contain the breach, conduct a prompt assessment, notify affected individuals as soon as practicable, and notify the Office of the Australian Information Commissioner (OAIC) in accordance with the Notifiable Data Breaches scheme under Part IIIC of the Privacy Act 1988 (Cth).</p>
+
+  <h2>11. User Safety and Content Responsibility</h2>
+  <p>The Platform allows users to upload, share, and interact with user-generated content. You are responsible for ensuring that you have the right to share any content you upload, your content does not infringe the rights of any third party, your content does not include harmful, abusive, defamatory, obscene, or unlawful material, and you comply with all applicable laws and our Terms of Service.</p>
+
+  <h2>12. Automated Decision-Making and Rankings</h2>
+  <p>The Platform uses automated systems, including our point-based ranking algorithm, to calculate player rankings, match results, and leaderboard positions. While these rankings may affect your experience on the Platform, they are based on objective performance data and do not involve profiling based on personal characteristics. If you believe that an automated decision has produced an inaccurate result, you may contact us to request a review.</p>
+
+  <h2>13. Children and Age Requirements</h2>
+  <p>The Platform is intended for users aged 16 years and over. We do not knowingly collect personal information from individuals under the age of 16. If you are under 16, you are not permitted to create an account or use the Platform. If we become aware that we have collected personal information from an individual under the age of 16 without appropriate authorisation, we will take reasonable steps to delete that information as soon as practicable.</p>
+
+  <h2>14. International Data Transfers</h2>
+  <p>While providing our services, your personal information may be transferred to and processed in countries other than Australia, including by service providers such as Base44. In accordance with Australian Privacy Principle 8, before disclosing personal information to an overseas recipient, we take reasonable steps to ensure that the recipient does not breach the Australian Privacy Principles in relation to that information.</p>
+
+  <h2>15. Your Rights</h2>
+  <p>You have the right to:</p>
+  <ul>
+    <li><strong>Access:</strong> Request a copy of the personal information we hold about you.</li>
+    <li><strong>Correction:</strong> Request that we correct any inaccurate or incomplete personal information.</li>
+    <li><strong>Deletion:</strong> Request that we delete your personal information, or delete your account directly through the Platform.</li>
+    <li><strong>Data portability:</strong> Where technically feasible, request a copy of your data in a structured, commonly used, and machine-readable format.</li>
+    <li><strong>Withdrawal of consent:</strong> Where we rely on your consent to process personal information, withdraw that consent at any time.</li>
+    <li><strong>Opt-out of marketing:</strong> Opt out of receiving promotional or marketing communications at any time.</li>
+    <li><strong>Cookie preferences:</strong> Manage your cookie preferences through your browser or device settings.</li>
+  </ul>
+  <p>To exercise any of these rights, please contact us at <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>. We will acknowledge your request and respond within 30 days.</p>
+
+  <h2>16. Complaints and Dispute Resolution</h2>
+  <p>If you have a concern or complaint about how we handle your personal information, we encourage you to contact us first at <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>. We will acknowledge your complaint within 7 days and aim to provide a substantive response within 30 days.</p>
+  <p>If you are not satisfied with our response, or if you believe we have breached the Australian Privacy Principles, you have the right to lodge a complaint with the Office of the Australian Information Commissioner (OAIC) at www.oaic.gov.au, by phone on 1300 363 992, or by post to GPO Box 5218, Sydney NSW 2001.</p>
+
+  <h2>17. Third-Party Links and Services</h2>
+  <p>The Platform may contain links to third-party websites, applications, or services that are not operated or controlled by us. This Privacy Policy does not apply to those third-party services. We encourage you to review the privacy policies of any third-party service before providing them with your personal information.</p>
+
+  <h2>18. Cookies and Tracking Technologies</h2>
+  <p>Our Platform uses cookies and similar tracking technologies to enhance your experience, analyse usage patterns, and support the functionality of the service. We use essential cookies (required for the Platform to function correctly), analytics cookies (to understand how users interact with the Platform), and preference cookies (to remember your settings). You can manage or disable cookies through your browser or device settings.</p>
+
+  <h2>19. Changes to This Privacy Policy</h2>
+  <p>We may update this Privacy Policy from time to time to reflect changes in our practices, services, applicable laws, or for other operational, legal, or regulatory reasons. Where we make material changes to this policy, we will notify you by posting the updated policy on the Platform and, where practicable, by sending you a notification.</p>
+
+  <h2>20. Governing Law</h2>
+  <p>This Privacy Policy is governed by and construed in accordance with the laws of Victoria, Australia, and the Commonwealth of Australia, including the Privacy Act 1988 (Cth) and the Australian Privacy Principles.</p>
+
+  <div class="contact-block">
+    <h3>Contact Us</h3>
+    <p><strong>Goodshots Basketball</strong></p>
+    <p>ABN: 60 641 616 792</p>
+    <p>Email: <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a></p>
+  </div>
+
+  <div class="legal-disclaimer-footer">
+    This Privacy Policy has been prepared as a template and general guide only. It does not constitute legal advice. You should seek independent legal advice to ensure this policy meets your specific circumstances and complies with all applicable laws and regulations before publishing it.
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <svg class="footer-logo-mark" viewBox="0 0 768 768" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="currentColor" d="M621.5,185.48c-23.92-14.35-66.42-35.64-123.61-43.09-20.04-2.61-72.72-7.54-135.89,11.61-53.85,16.32-88.88,42.13-115.15,61.85,0,0-88.13,62.82-134.25,163.13-10.39,22.6-22.71,49.42-29.8,88.01-12.77,69.53.59,127.49,10.6,159.34,7.14-27.87,20.79-68.37,48.3-111.43,0,0,23.56-36.88,53.3-65.9,84.3-82.28,218.75-94.9,246.12-97.06,60.13-55.49,120.25-110.97,180.38-166.46"/>
+            <circle fill="currentColor" cx="563.66" cy="499.55" r="126.78"/>
+          </svg>
+          <span>GOODSHOTS</span>
+        </div>
+        <p class="footer-tagline">Where every bucket counts. Track, verify, climb.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="mailto:goodshots.basketball@gmail.com">Email Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 GOODSHOTS. ALL RIGHTS RESERVED.</span>
+      <span>BUILT IN MELBOURNE · BETA COMING SOON</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
