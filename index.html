@@ -83,10 +83,13 @@
     flex-shrink: 0;
     color: var(--orange);
     transition: transform 0.4s ease;
+    /* Mark sits in lower-left of its 768x768 viewBox, so nudge up
+       so its visual center aligns with the GOODSHOTS wordmark. */
+    transform: translateY(-1.5px);
   }
 
   .nav-logo:hover .logo-mark {
-    transform: rotate(-12deg);
+    transform: translateY(-1.5px) rotate(-12deg);
   }
 
   .nav-links {
@@ -1092,6 +1095,8 @@
     height: 64px;
     color: var(--orange);
     flex-shrink: 0;
+    /* Match nav logo alignment - mark sits low in its viewBox */
+    transform: translateY(-3px);
   }
 
   .footer-brand .dot { color: var(--orange); }
@@ -1450,6 +1455,102 @@
   .phones .phone-1 .phone-screen {
     background: #000 !important;
   }
+
+  /* ============================================================
+     MOBILE FIXES (≤ 768px)
+     - iPhone showcase becomes horizontal swipe carousel
+     - Stat cards restack vertically (no rotation/overlap)
+     - GOODSHOTS logo: tighter gap + visual alignment
+     ============================================================ */
+  @media (max-width: 768px) {
+
+    /* ---- Logo: mobile spacing only (alignment handled globally) ---- */
+    .nav-logo {
+      gap: 6px;
+    }
+    .footer-brand {
+      gap: 10px;
+    }
+
+    /* ---- Hero stat cards: stack vertically, no overlap ---- */
+    .hero-visual {
+      height: auto !important;
+      min-height: 0 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      gap: 16px !important;
+      padding: 20px 0 !important;
+      order: 2;
+    }
+    .stat-card {
+      position: relative !important;
+      top: auto !important;
+      bottom: auto !important;
+      left: auto !important;
+      right: auto !important;
+      width: 85% !important;
+      max-width: 320px !important;
+      transform: none !important;
+      animation: none !important;
+      margin: 0 !important;
+    }
+    .stat-card-1,
+    .stat-card-2,
+    .stat-card-3 {
+      transform: none !important;
+      animation: none !important;
+    }
+
+    /* ---- iPhone showcase: swipeable carousel ---- */
+    .phones {
+      display: flex !important;
+      flex-wrap: nowrap !important;
+      justify-content: flex-start !important;
+      align-items: center !important;
+      gap: 16px !important;
+      overflow-x: auto !important;
+      overflow-y: hidden !important;
+      scroll-snap-type: x mandatory !important;
+      -webkit-overflow-scrolling: touch !important;
+      padding: 20px 20px 28px !important;
+      margin: 40px -20px 0 !important;
+      scrollbar-width: none;
+    }
+    .phones::-webkit-scrollbar {
+      display: none;
+    }
+    .phones .phone,
+    .phones .phone-1,
+    .phones .phone-2,
+    .phones .phone-3 {
+      scroll-snap-align: center !important;
+      flex: 0 0 auto !important;
+      width: 240px !important;
+      height: 480px !important;
+      transform: none !important;
+    }
+
+    /* Scroll hint pill below carousel */
+    .showcase .phones::after {
+      content: '';
+    }
+    .showcase-inner {
+      position: relative;
+    }
+    .showcase-inner::after {
+      content: '‹ swipe ›';
+      display: block;
+      text-align: center;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--muted);
+      opacity: 0.7;
+      margin-top: 4px;
+    }
+  }
+
 </style>
 </head>
 <body>
@@ -1892,7 +1993,7 @@
     privacy: {
       eyebrow: 'Legal',
       title: 'Privacy Policy',
-      updated: 'Last updated: April 2026',
+      updated: 'Last updated: May 2026',
       entity: `<strong>Operated by:</strong> Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;)<br><strong>ABN:</strong> 60 641 616 792<br><strong>Email:</strong> <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>`,
       intro: `Goodshots (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) is committed to protecting your personal information and handling it in accordance with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs). This Privacy Policy explains how we collect, use, disclose, store, and otherwise manage your personal information when you access or use our mobile application and related services (the &ldquo;Platform&rdquo;).`,
       body: `
@@ -1921,9 +2022,11 @@
         <p>When you access or use the Platform, certain information is collected automatically, including:</p>
         <ul>
           <li>Device and system information (such as device type, operating system, and unique device identifiers)</li>
-          <li>IP address</li>
+          <li>IP address (which may be used to approximate your general location)</li>
           <li>Usage and interaction data (such as features accessed, pages viewed, and session duration)</li>
           <li>Location data (only if you have enabled location services on your device &mdash; you may disable this at any time through your device settings)</li>
+          <li>Error reports, crash data, and diagnostic information, collected through our error monitoring provider (Sentry) to help us identify and resolve technical issues</li>
+          <li>Session replay data, including mouse movements, clicks, scrolling, navigation patterns, console logs, and network requests, captured by Sentry&rsquo;s Session Replay feature. Sensitive text content and media are masked or blocked by default to protect your information. This data is used solely to diagnose bugs and improve user experience, and is retained by Sentry for a limited period before being deleted. For more information, see <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry&rsquo;s Privacy Policy</a>.</li>
         </ul>
         <h4>3.3 Information from Other Users</h4>
         <p>We may receive limited information about you from other users of the Platform, for example through:</p>
@@ -1976,6 +2079,8 @@
           <li>Cloud storage and database providers</li>
           <li>Payment processors</li>
           <li>Analytics tools</li>
+          <li>Error monitoring and session replay providers (including Sentry), which help us detect, diagnose, and resolve technical issues with the Platform</li>
+          <li>Email and marketing communication providers (including MailerLite), which we use to manage our waitlist and send transactional or marketing communications where you have consented to receive them</li>
         </ul>
         <p>These providers may store and process your personal information on our behalf. They are contractually required to follow our instructions, implement appropriate security measures, and handle your information in accordance with applicable privacy laws.</p>
         <h4>6.3 Legal Disclosure</h4>
