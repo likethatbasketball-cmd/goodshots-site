@@ -738,7 +738,7 @@
   }
 
   .ranking-visual::before {
-    content: 'ELO';
+    content: 'RANKED';
     position: absolute;
     top: 50%; left: 50%;
     transform: translate(-50%, -50%);
@@ -1637,11 +1637,11 @@
 <div class="marquee">
 <span>JOIN WAITLIST FOR EARLY BETA ACCESS</span><span class="dot">●</span>
 <span>VERIFIED RESULTS ONLY</span><span class="dot">●</span>
-<span>ELO RANKED</span><span class="dot">●</span>
+<span>RANKED</span><span class="dot">●</span>
 <span>BUILT BY HOOPERS</span><span class="dot">●</span>
 <span>JOIN WAITLIST FOR EARLY BETA ACCESS</span><span class="dot">●</span>
 <span>VERIFIED RESULTS ONLY</span><span class="dot">●</span>
-<span>ELO RANKED</span><span class="dot">●</span>
+<span>RANKED</span><span class="dot">●</span>
 <span>BUILT BY HOOPERS</span><span class="dot">●</span>
 </div>
 </div>
@@ -1662,7 +1662,7 @@
 </div>
 <div class="feature">
 <div class="feature-num">03 / Rank</div>
-<h3 class="feature-title">ELO Leaderboards</h3>
+<h3 class="feature-title">Ranked Leaderboards</h3>
 <p class="feature-desc">Beat higher-ranked players, climb faster. Lose to lower-ranked players, drop harder. Global, local, and Under-20 boards keep the comp real.</p>
 </div>
 <div class="feature">
@@ -1686,13 +1686,13 @@
 </div>
 </div>
 </section>
-<!-- ============ RANKING / ELO ============ -->
+<!-- ============ RANKING ============ -->
 <section class="ranking">
 <div class="ranking-text">
 <div class="section-label">The System</div>
 <h2>Every game<br/>moves the needle.</h2>
 <p>
-      Goodshots uses an ELO-based ranking system that rewards real competition.
+      Goodshots uses a points system that rewards real competition.
       Beat someone above you? Big jump. Get caught sleeping by someone below?
       You feel it. No participation trophies.
     </p>
@@ -1760,11 +1760,11 @@
 </div>
 <div class="faq-item">
 <button class="faq-q">
-        Is the app free during beta?
+        Is Goodshots free?
         <span class="faq-q-icon">+</span>
 </button>
 <div class="faq-a">
-<p>Yes. The beta is completely free for everyone. We may introduce premium features later, but core functionality will always be available without a paywall.</p>
+<p>The social side is free, permanently &mdash; posting, comments, follows, recording verified matches, earning coins and climbing the prestige tiers. Goodshots Pro is an optional paid subscription that unlocks ranked competition: private leagues and entry to the verified boards. Current prices are shown in the app and on the App Store listing.</p>
 </div>
 </div>
 <div class="faq-item">
@@ -1773,7 +1773,7 @@
         <span class="faq-q-icon">+</span>
 </button>
 <div class="faq-a">
-<p>After a 1v1 match, both players need to confirm the score before it's posted. Each profile has a unique verification code that the other player enters. No verification, no result. This stops fake wins and keeps the leaderboards honest.</p>
+<p>After a 1v1, one player opens their Game Code &mdash; a QR code that rotates every few minutes &mdash; and the other scans it with the app. That scan signs the result, so it can only be recorded with the other player physically there. The code can only be used once, and it expires on its own. No scan, no result. That is what stops invented wins and keeps the boards honest.</p>
 </div>
 </div>
 <div class="faq-item">
@@ -1863,9 +1863,9 @@
 <div class="footer-col">
 <h4>Legal</h4>
 <ul>
-<li><a href="#" onclick="openLegal('privacy'); return false;">Privacy Policy</a></li>
-<li><a href="#" onclick="openLegal('terms'); return false;">Terms &amp; Conditions</a></li>
-<li><a href="#" onclick="openLegal('disclaimer'); return false;">Disclaimer</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="terms.html">Terms &amp; Conditions</a></li>
+<li><a href="disclaimer.html">Disclaimer</a></li>
 </ul>
 </div>
 <div class="footer-col">
@@ -1883,24 +1883,6 @@
 </div>
 </div>
 </footer>
-<!-- ============ LEGAL OVERLAYS ============ -->
-<div class="legal-overlay" id="legalOverlay">
-<div class="legal-header">
-<div class="legal-header-brand">
-<svg aria-hidden="true" viewbox="0 0 768 768" xmlns="http://www.w3.org/2000/svg">
-<path d="M621.5,185.48c-23.92-14.35-66.42-35.64-123.61-43.09-20.04-2.61-72.72-7.54-135.89,11.61-53.85,16.32-88.88,42.13-115.15,61.85,0,0-88.13,62.82-134.25,163.13-10.39,22.6-22.71,49.42-29.8,88.01-12.77,69.53.59,127.49,10.6,159.34,7.14-27.87,20.79-68.37,48.3-111.43,0,0,23.56-36.88,53.3-65.9,84.3-82.28,218.75-94.9,246.12-97.06,60.13-55.49,120.25-110.97,180.38-166.46" fill="currentColor"></path>
-<circle cx="563.66" cy="499.55" fill="currentColor" r="126.78"></circle>
-</svg>
-<span>GOODSHOTS</span>
-</div>
-<button aria-label="Close" class="legal-close" onclick="closeLegal()">×</button>
-</div>
-<div class="legal-scroll">
-<div class="legal-content" id="legalContent">
-<!-- content injected by JS -->
-</div>
-</div>
-</div>
 <script>
   // ============ MOBILE NAV ============
   const navToggle = document.getElementById('navToggle');
@@ -1988,475 +1970,20 @@
     observer.observe(el);
   });
 
-  // ============ LEGAL OVERLAY ============
-  const legalContent = {
-    privacy: {
-      eyebrow: 'Legal',
-      title: 'Privacy Policy',
-      updated: 'Last updated: May 2026',
-      entity: `<strong>Operated by:</strong> Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;)<br><strong>ABN:</strong> 60 641 616 792<br><strong>Email:</strong> <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>`,
-      intro: `Goodshots (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) is committed to protecting your personal information and handling it in accordance with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs). This Privacy Policy explains how we collect, use, disclose, store, and otherwise manage your personal information when you access or use our mobile application and related services (the &ldquo;Platform&rdquo;).`,
-      body: `
-        <h3>1. Introduction</h3>
-        <p>Where our Platform is accessible to users located outside of Australia, we also have regard to applicable data protection laws in those jurisdictions, including the General Data Protection Regulation (GDPR) for users in the European Economic Area and the California Consumer Privacy Act (CCPA) for users in California, United States.</p>
-        <p>By creating an account or using the Platform, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with our practices, please do not use the Platform.</p>
-
-        <h3>2. Who We Are</h3>
-        <p>The Platform is operated by Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;), ABN 60 641 616 792. We are the data controller of your personal information and are responsible for determining the purposes and means of processing your data.</p>
-
-        <h3>3. Information We Collect</h3>
-        <p>We only collect personal information that is reasonably necessary for, or directly related to, the functions and activities of the Platform. We do not collect personal information unless it is required to deliver our services to you.</p>
-        <h4>3.1 Information You Provide</h4>
-        <p>When you register for an account, use the Platform&rsquo;s features, or communicate with us, you may provide us with the following types of personal information:</p>
-        <ul>
-          <li>Name and username</li>
-          <li>Email address</li>
-          <li>Password (securely hashed using industry-standard methods &mdash; we never store or have access to your password in plain text)</li>
-          <li>Payment details (processed securely by our authorised third-party payment processors &mdash; we do not store your credit card or payment card details on our systems)</li>
-          <li>Identity verification documents (used solely for age verification and player status verification purposes, and securely deleted after verification is complete)</li>
-          <li>Basketball-related activity, including match results, competition participation, and ranking data</li>
-          <li>Photos, videos, and other user-generated content you choose to upload</li>
-          <li>Communications you send to us, including support enquiries and feedback</li>
-        </ul>
-        <h4>3.2 Information Collected Automatically</h4>
-        <p>When you access or use the Platform, certain information is collected automatically, including:</p>
-        <ul>
-          <li>Device and system information (such as device type, operating system, and unique device identifiers)</li>
-          <li>IP address (which may be used to approximate your general location)</li>
-          <li>Usage and interaction data (such as features accessed, pages viewed, and session duration)</li>
-          <li>Location data (only if you have enabled location services on your device &mdash; you may disable this at any time through your device settings)</li>
-          <li>Error reports, crash data, and diagnostic information, collected through our error monitoring provider (Sentry) to help us identify and resolve technical issues</li>
-          <li>Session replay data, including mouse movements, clicks, scrolling, navigation patterns, console logs, and network requests, captured by Sentry&rsquo;s Session Replay feature. Sensitive text content and media are masked or blocked by default to protect your information. This data is used solely to diagnose bugs and improve user experience, and is retained by Sentry for a limited period before being deleted. For more information, see <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry&rsquo;s Privacy Policy</a>.</li>
-        </ul>
-        <h4>3.3 Information from Other Users</h4>
-        <p>We may receive limited information about you from other users of the Platform, for example through:</p>
-        <ul>
-          <li>Match verification scans submitted by another player to confirm a competition result involving you</li>
-          <li>Invitations to private leagues or competitions sent by other users</li>
-          <li>Reports or complaints submitted by other users regarding content or conduct</li>
-        </ul>
-
-        <h3>4. Sensitive Information</h3>
-        <p>Under the Privacy Act 1988 (Cth), certain categories of personal information are classified as &ldquo;sensitive information&rdquo; and attract additional protections. These categories include biometric data, racial or ethnic origin, health information, and related matters.</p>
-        <p>Some data we collect may be considered sensitive, including:</p>
-        <ul>
-          <li>Identity verification documents (such as a driver&rsquo;s licence, passport, or proof of age card), which may contain photographs or other identifying information. These documents are collected solely for the purpose of age verification.</li>
-          <li>Media content (photos and videos) that identifies individuals.</li>
-        </ul>
-        <p>We only collect sensitive information where you have provided consent and where the collection is reasonably necessary to provide our services. We do not collect health information, biometric data, racial or ethnic origin data, or any other category of sensitive information beyond what is listed above.</p>
-        <p>Sensitive information is subject to enhanced protections, including restricted access, encryption, and prompt deletion where it is no longer required.</p>
-
-        <h3>5. How and Why We Use Your Information</h3>
-        <p>We only use your personal information for purposes you would reasonably expect, or where we have obtained your consent. Our processing of your personal information is based on one or more of the following grounds:</p>
-        <ul>
-          <li><strong>Consent:</strong> You have given us clear consent to process your personal information for a specific purpose.</li>
-          <li><strong>Contractual necessity:</strong> Processing is necessary to provide you with the services you have requested and to fulfil our obligations under our Terms of Service.</li>
-          <li><strong>Legitimate interests:</strong> Processing is necessary for our legitimate business interests (such as improving the Platform, ensuring security, and preventing fraud).</li>
-          <li><strong>Legal obligation:</strong> Processing is necessary to comply with applicable laws, regulations, or enforceable governmental requests.</li>
-        </ul>
-        <h4>5.1 Specific Purposes</h4>
-        <p>We use your personal information to:</p>
-        <ul>
-          <li>Create and manage your account, verify your identity and age, and enable access to the Platform&rsquo;s features.</li>
-          <li>Provide our core services, including facilitating basketball competitions and challenges, processing match verification scans between players, maintaining leaderboards and rankings, and enabling participation in private leagues and competitions.</li>
-          <li>Display user-generated content, including photos, videos, and match results, in accordance with the social features of the Platform.</li>
-          <li>Process payments for premium features or competition entry fees through our authorised payment processors.</li>
-          <li>Maintain the safety, security, and integrity of the Platform, including detecting and preventing fraud, abuse, or violations of our Terms of Service.</li>
-          <li>Improve the Platform&rsquo;s features, functionality, and performance through usage analysis and feedback.</li>
-          <li>Communicate with you regarding service updates, competition results, match verifications, league invitations, and support enquiries.</li>
-          <li>Send promotional or marketing communications, which you may opt out of at any time.</li>
-          <li>Comply with applicable laws, regulations, legal processes, or enforceable governmental requests.</li>
-        </ul>
-
-        <h3>6. How We Share Your Information</h3>
-        <p>We do not rent or sell any personal information to any third party. We only share your information in the limited circumstances described below.</p>
-        <h4>6.1 Public and Social Features</h4>
-        <p>The Platform includes social features. Information visible to other users of the Platform may include your username and profile details, match results and competition rankings, photos, videos, and other content you choose to upload, and location data attached to posts (only where you choose to share your location). You are responsible for the content you choose to share publicly.</p>
-        <h4>6.2 Service Providers and Data Processors</h4>
-        <p>We engage trusted third-party service providers to help us operate and support the Platform. These providers act as data processors on our behalf and include:</p>
-        <ul>
-          <li>Backend infrastructure and application hosting providers (including Base44)</li>
-          <li>Cloud storage and database providers</li>
-          <li>Payment processors</li>
-          <li>Analytics tools</li>
-          <li>Error monitoring and session replay providers (including Sentry), which help us detect, diagnose, and resolve technical issues with the Platform</li>
-          <li>Email and marketing communication providers (including MailerLite), which we use to manage our waitlist and send transactional or marketing communications where you have consented to receive them</li>
-        </ul>
-        <p>These providers may store and process your personal information on our behalf. They are contractually required to follow our instructions, implement appropriate security measures, and handle your information in accordance with applicable privacy laws.</p>
-        <h4>6.3 Legal Disclosure</h4>
-        <p>We may disclose your personal information where required or authorised by law, including to comply with applicable laws, enforce our Terms of Service, prevent harm, or respond to lawful requests from law enforcement.</p>
-        <h4>6.4 De-identified and Aggregated Data</h4>
-        <p>We may use aggregated, de-identified data (which cannot reasonably be used to identify you) for analytics, research, and service improvement.</p>
-
-        <h3>7. Data Retention</h3>
-        <p>We retain your personal information only for as long as is reasonably necessary to fulfil the purposes for which it was collected. Your personal information is retained for as long as you maintain an active account on the Platform. If you choose to delete your account, all personal data associated with your account will be permanently deleted from our active systems.</p>
-        <p>Following account deletion, certain data may be retained for a limited period where required by law, for the resolution of disputes, or in secure system backups and logs (purged in accordance with our retention schedule and in any event no longer than 12 months after account deletion).</p>
-
-        <h3>8. Security</h3>
-        <p>We take the security of your personal information seriously and have implemented a range of technical and organisational measures to safeguard it. These include:</p>
-        <ul>
-          <li>Encryption of your data both during transmission and while stored on our systems</li>
-          <li>Access controls that restrict data access to authorised personnel only, based on the principle of least privilege</li>
-          <li>Secure hashing of passwords using industry-standard methods</li>
-          <li>Ongoing monitoring, vulnerability testing, and security assessments of our systems</li>
-          <li>Input validation and protective measures to guard against common security threats</li>
-        </ul>
-        <p>While no method of electronic storage or transmission is completely secure, we are committed to continuously reviewing and improving our security practices to protect your information.</p>
-
-        <h3>9. Data Breach Notification</h3>
-        <p>We maintain a data breach response plan to ensure that any breach of personal information is handled promptly and in accordance with our legal obligations. In the event of a data breach involving your personal information that is likely to result in serious harm, we will take immediate steps to contain the breach, conduct a prompt assessment, notify affected individuals as soon as practicable, and notify the Office of the Australian Information Commissioner (OAIC) in accordance with the Notifiable Data Breaches scheme under Part IIIC of the Privacy Act 1988 (Cth).</p>
-
-        <h3>10. User Safety and Content Responsibility</h3>
-        <p>The Platform allows users to upload, share, and interact with user-generated content. You are responsible for ensuring that you have the right to share any content you upload, your content does not infringe the rights of any third party, your content does not include harmful, abusive, defamatory, obscene, or unlawful material, and you comply with all applicable laws and our Terms of Service.</p>
-
-        <h3>11. Automated Decision-Making and Rankings</h3>
-        <p>The Platform uses automated systems, including our point-based ranking algorithm, to calculate player rankings, match results, and leaderboard positions. While these rankings may affect your experience on the Platform, they are based on objective performance data and do not involve profiling based on personal characteristics. If you believe that an automated decision has produced an inaccurate result, you may contact us to request a review.</p>
-
-        <h3>12. Children and Age Requirements</h3>
-        <p>The Platform is intended for users aged 16 years and over. We do not knowingly collect personal information from individuals under the age of 16. If you are under 16, you are not permitted to create an account or use the Platform. If we become aware that we have collected personal information from an individual under the age of 16 without appropriate authorisation, we will take reasonable steps to delete that information as soon as practicable.</p>
-
-        <h3>13. International Data Transfers</h3>
-        <p>While providing our services, your personal information may be transferred to and processed in countries other than Australia, including by service providers such as Base44. In accordance with Australian Privacy Principle 8, before disclosing personal information to an overseas recipient, we take reasonable steps to ensure that the recipient does not breach the Australian Privacy Principles in relation to that information.</p>
-
-        <h3>14. Your Rights</h3>
-        <p>You have the right to:</p>
-        <ul>
-          <li><strong>Access:</strong> Request a copy of the personal information we hold about you.</li>
-          <li><strong>Correction:</strong> Request that we correct any inaccurate or incomplete personal information.</li>
-          <li><strong>Deletion:</strong> Request that we delete your personal information, or delete your account directly through the Platform.</li>
-          <li><strong>Data portability:</strong> Where technically feasible, request a copy of your data in a structured, commonly used, and machine-readable format.</li>
-          <li><strong>Withdrawal of consent:</strong> Where we rely on your consent to process personal information, withdraw that consent at any time.</li>
-          <li><strong>Opt-out of marketing:</strong> Opt out of receiving promotional or marketing communications at any time.</li>
-          <li><strong>Cookie preferences:</strong> Manage your cookie preferences through your browser or device settings.</li>
-        </ul>
-        <p>To exercise any of these rights, please contact us at <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>. We will acknowledge your request and respond within 30 days.</p>
-
-        <h3>15. Complaints and Dispute Resolution</h3>
-        <p>If you have a concern or complaint about how we handle your personal information, we encourage you to contact us first at <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>. We will acknowledge your complaint within 7 days and aim to provide a substantive response within 30 days.</p>
-        <p>If you are not satisfied with our response, or if you believe we have breached the Australian Privacy Principles, you have the right to lodge a complaint with the Office of the Australian Information Commissioner (OAIC) at www.oaic.gov.au, by phone on 1300 363 992, or by post to GPO Box 5218, Sydney NSW 2001.</p>
-
-        <h3>16. Third-Party Links and Services</h3>
-        <p>The Platform may contain links to third-party websites, applications, or services that are not operated or controlled by us. This Privacy Policy does not apply to those third-party services. We encourage you to review the privacy policies of any third-party service before providing them with your personal information.</p>
-
-        <h3>17. Cookies and Tracking Technologies</h3>
-        <p>Our Platform uses cookies and similar tracking technologies to enhance your experience, analyse usage patterns, and support the functionality of the service. We use essential cookies (required for the Platform to function correctly), analytics cookies (to understand how users interact with the Platform), and preference cookies (to remember your settings). You can manage or disable cookies through your browser or device settings.</p>
-
-        <h3>18. Changes to This Privacy Policy</h3>
-        <p>We may update this Privacy Policy from time to time to reflect changes in our practices, services, applicable laws, or for other operational, legal, or regulatory reasons. Where we make material changes to this policy, we will notify you by posting the updated policy on the Platform and, where practicable, by sending you a notification.</p>
-
-        <h3>19. Governing Law</h3>
-        <p>This Privacy Policy is governed by and construed in accordance with the laws of Victoria, Australia, and the Commonwealth of Australia, including the Privacy Act 1988 (Cth) and the Australian Privacy Principles.</p>
-
-        <div class="contact-block">
-          <h4>Contact Us</h4>
-          <p><strong>Goodshots Basketball</strong></p>
-          <p>ABN: 60 641 616 792</p>
-          <p>Email: <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a></p>
-        </div>
-
-        <div class="legal-disclaimer-footer">
-          This Privacy Policy has been prepared as a template and general guide only. It does not constitute legal advice. You should seek independent legal advice to ensure this policy meets your specific circumstances and complies with all applicable laws and regulations before publishing it.
-        </div>
-      `
-    },
-
-    terms: {
-      eyebrow: 'Legal',
-      title: 'Terms & Conditions',
-      updated: 'Last updated: April 2026',
-      entity: `<strong>Operated by:</strong> Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;)<br><strong>ABN:</strong> 60 641 616 792<br><strong>Email:</strong> <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>`,
-      intro: `These Terms and Conditions (&ldquo;Terms&rdquo;) govern your access to and use of the Goodshots Basketball mobile application (&ldquo;the App&rdquo;). By creating an account, accessing, or using the App, you agree to be bound by these Terms, our Privacy Policy, and our Disclaimer. If you do not agree to these Terms, you must not use the App.`,
-      body: `
-        <h3>1. Introduction and Acceptance</h3>
-        <p>These Terms constitute a legally binding agreement between you and Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;). We may update these Terms from time to time in accordance with Section 17 below.</p>
-
-        <h3>2. Eligibility</h3>
-        <p>To use the App, you must:</p>
-        <ul>
-          <li>Be at least 16 years of age</li>
-          <li>If you are under 18 years of age, have obtained the consent of a parent or legal guardian to agree to these Terms and to use the App. Your parent or guardian agrees to be responsible for your use of the App and to be bound by these Terms on your behalf</li>
-          <li>If you are 18 years of age or older, have the legal capacity to enter into a binding agreement</li>
-          <li>Comply with all applicable local, state, national, and international laws and regulations</li>
-        </ul>
-        <p>We reserve the right to request proof of age at any time and to suspend or terminate accounts where we reasonably believe the user does not meet the minimum age requirement.</p>
-
-        <h3>3. Account Registration and Security</h3>
-        <h4>3.1 Account Creation</h4>
-        <p>To access certain features of the App, you must create an account. When registering, you agree to:</p>
-        <ul>
-          <li>Provide accurate, current, and complete information</li>
-          <li>Maintain and promptly update your account information to keep it accurate and complete</li>
-          <li>Not create an account using a false identity or information, or on behalf of someone other than yourself without their authorisation</li>
-          <li>Not create multiple accounts for the purpose of manipulating rankings, competitions, or any other App feature</li>
-        </ul>
-        <h4>3.2 Account Security</h4>
-        <p>You are solely responsible for maintaining the confidentiality of your login credentials, all activities that occur under your account, and notifying us immediately at <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a> if you become aware of any unauthorised use of your account.</p>
-
-        <h3>4. Subscriptions and Payments</h3>
-        <h4>4.1 Free and Premium Tiers</h4>
-        <p>The App offers a free tier with access to core features, and a premium subscription tier with access to additional features and functionality. Details of the features included in each tier are described within the App and may change from time to time.</p>
-        <h4>4.2 Billing and Auto-Renewal</h4>
-        <p>Premium subscriptions are billed through the Apple App Store or Google Play Store. By subscribing, you acknowledge that payment will be charged at confirmation of purchase, your subscription will automatically renew unless you cancel at least 24 hours before the end of the current period, and you can manage and cancel your subscription through your device&rsquo;s App Store account settings.</p>
-        <h4>4.3 Price Changes</h4>
-        <p>We reserve the right to change subscription pricing at any time. Any price changes will take effect at the start of the next billing period following notice of the change.</p>
-        <h4>4.4 Refunds</h4>
-        <p>All purchases are processed through the App Stores. Refund requests are subject to the applicable App Store&rsquo;s refund policies. We do not directly process refunds.</p>
-        <div class="legal-note"><em>Nothing in this section excludes or limits any rights you may have under the Australian Consumer Law or other applicable consumer protection legislation.</em></div>
-
-        <h3>5. User-Generated Content</h3>
-        <h4>5.1 Your Content</h4>
-        <p>The App allows you to upload, post, and share content including photographs, videos, statistics, comments, and other materials (&ldquo;User Content&rdquo;). You retain ownership of your User Content, subject to the licence granted below.</p>
-        <h4>5.2 Licence Grant</h4>
-        <p>By posting User Content on the App, you grant Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;) a non-exclusive, worldwide, royalty-free, transferable, sublicensable licence to use, reproduce, modify, adapt, publish, display, and distribute your User Content in connection with operating and promoting the App.</p>
-        <h4>5.3 Your Representations</h4>
-        <p>You represent and warrant that you own or have the necessary rights to post your User Content, your User Content does not infringe the rights of any third party, your User Content is accurate and not misleading, and your User Content complies with these Terms and all applicable laws.</p>
-        <h4>5.4 Prohibited Content</h4>
-        <p>You must not post User Content that:</p>
-        <ul>
-          <li>Is defamatory, obscene, offensive, hateful, discriminatory, or inflammatory</li>
-          <li>Promotes violence, harassment, bullying, or intimidation of any person</li>
-          <li>Contains nudity or sexually explicit material</li>
-          <li>Infringes any copyright, trademark, patent, or other intellectual property right</li>
-          <li>Impersonates any person or entity, or falsely represents your affiliation with any person or entity</li>
-          <li>Contains viruses, malware, or other harmful code</li>
-          <li>Is spam, unsolicited advertising, or promotional material</li>
-          <li>Is unlawful or encourages unlawful activity</li>
-          <li>Exploits or endangers minors in any way</li>
-        </ul>
-        <h4>5.4.1 Private Leagues</h4>
-        <p>Within Private Leagues, users are permitted to use informal language, including banter and trash talk, in comments, captions, and descriptions. However, all other prohibitions listed in Section 5.4 continue to apply in full. We reserve the right to moderate, remove content from, or take action against users within Private Leagues where content violates these Terms.</p>
-        <h4>5.5 Content Moderation</h4>
-        <p>We reserve the right, but are not obligated, to review, monitor, edit, or remove any User Content at our sole discretion, without notice, for any reason, including but not limited to violation of these Terms.</p>
-
-        <h3>6. Comment Section and Communications</h3>
-        <p>The App currently features a comment section that allows users to interact with each other&rsquo;s content. Additional communication features, including direct messaging, may be introduced in the future. When using the comment section or any future communication features, you agree to:</p>
-        <ul>
-          <li>Treat other users with respect and courtesy</li>
-          <li>Not engage in harassment, bullying, stalking, or threatening behaviour</li>
-          <li>Not post spam, advertisements, or solicitations</li>
-          <li>Not share personal information of other users without their consent</li>
-          <li>Report any abusive or inappropriate behaviour to us</li>
-        </ul>
-
-        <h3>7. Leagues and Competitions</h3>
-        <h4>7.1 User-Created Leagues</h4>
-        <p>The App allows users to create and manage private leagues and competitions. If you create a league or competition, you are solely responsible for setting rules, managing participants, and ensuring fair operation. You must ensure your league complies with these Terms and all applicable laws, and must not use the league feature for any unlawful purpose, including unlicensed gambling or betting.</p>
-        <h4>7.2 Participation</h4>
-        <p>If you join a league created by another user, you agree to abide by the rules set by the league creator (provided they do not conflict with these Terms), acknowledge that we do not verify or endorse user-created leagues, and understand that any disputes are between you and the league creator or other participants.</p>
-        <h4>7.3 Our Rights</h4>
-        <p>We reserve the right to remove, suspend, or modify any league or competition that violates these Terms, promotes unlawful activity, or is otherwise harmful to the App community.</p>
-
-        <h3>8. Contests and Prizes</h3>
-        <p>From time to time, Goodshots Basketball may offer contests, challenges, or promotional events with prizes. Each contest will be governed by supplementary terms and conditions published at the time of the contest. We reserve the right to modify, suspend, or cancel any contest at our sole discretion. Winners may be required to provide proof of identity and eligibility before receiving prizes.</p>
-
-        <h3>9. Ranking System and Player Verification</h3>
-        <h4>9.1 Rankings and Points</h4>
-        <p>The App features a point-based ranking system and leaderboards generated by an automated algorithm. You acknowledge that:</p>
-        <ul>
-          <li>Rankings are calculated algorithmically and may not accurately reflect true skill, ability, or performance</li>
-          <li>We do not guarantee the accuracy, fairness, or reliability of the ranking system</li>
-          <li>Rankings should not be relied upon for scouting, recruitment, selection, or any other consequential decision</li>
-          <li>The ranking algorithm may be modified, updated, or recalibrated at any time without prior notice</li>
-          <li>Any attempt to manipulate, exploit, or artificially inflate rankings is strictly prohibited and may result in immediate account suspension or termination</li>
-        </ul>
-        <h4>9.2 Player Verification</h4>
-        <p>The App may offer a verification feature. Verification indicates only that a user has completed our verification process. It does not constitute an endorsement, certification, or guarantee of a user&rsquo;s identity, skill level, character, or any other attribute.</p>
-
-        <h3>10. Push Notifications</h3>
-        <p>By using the App, you may receive push notifications relating to activity on your account, new features, competitions, or promotional offers. You can manage or disable push notifications at any time through your device settings.</p>
-
-        <h3>11. Location-Based Features</h3>
-        <p>Certain features of the App may use location data to enhance your experience, such as finding nearby courts, players, or events. Location-based features require your consent, which you can provide or withdraw at any time through your device settings.</p>
-
-        <h3>12. Third-Party Integrations and Links</h3>
-        <p>The App may integrate with or link to third-party platforms and services, including but not limited to Instagram and YouTube. Your use of third-party platforms is subject to those platforms&rsquo; own terms of service and privacy policies. We are not responsible for the content, practices, or policies of any third-party platform.</p>
-
-        <h3>13. Intellectual Property</h3>
-        <h4>13.1 Our Intellectual Property</h4>
-        <p>The App, including its name, logo, branding, design, layout, algorithms, source code, and all original content (excluding User Content), is the intellectual property of Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;) and is protected by Australian and international intellectual property laws.</p>
-        <p>You must not, without our prior written consent, reproduce, modify, or create derivative works of any part of the App, use our trademarks, logos, or branding in any manner that may cause confusion or imply endorsement, or reverse engineer, decompile, or disassemble any part of the App.</p>
-        <h4>13.2 User Intellectual Property</h4>
-        <p>You retain all intellectual property rights in your User Content, subject to the licence granted to us under Section 5.2 of these Terms.</p>
-        <h4>13.3 Copyright Complaints</h4>
-        <p>If you believe that content on the App infringes your copyright, please contact us at <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a> with a description of the copyrighted work, the location of the allegedly infringing material, your contact information, a statement of good faith belief, and a statement under penalty of perjury that the information is accurate.</p>
-
-        <h3>14. Prohibited Conduct</h3>
-        <p>In addition to the content-specific prohibitions in Section 5.4, you agree not to:</p>
-        <ul>
-          <li>Use the App for any unlawful purpose or in violation of any applicable law or regulation</li>
-          <li>Attempt to gain unauthorised access to the App, other users&rsquo; accounts, or our systems or networks</li>
-          <li>Use bots, scrapers, crawlers, or other automated means to access the App or collect data from it</li>
-          <li>Create fake or duplicate accounts to manipulate rankings, competitions, or any other feature</li>
-          <li>Interfere with, disrupt, or place an undue burden on the App or its infrastructure</li>
-          <li>Circumvent, disable, or otherwise interfere with any security features of the App</li>
-          <li>Use the App to transmit any viruses, worms, or other malicious code</li>
-          <li>Exploit any vulnerability or bug in the App for personal gain or to cause harm</li>
-        </ul>
-
-        <h3>15. Account Suspension and Termination</h3>
-        <h4>15.1 Termination by You</h4>
-        <p>You may delete your account at any time through the App settings or by contacting us at <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>. Upon account deletion, your profile and User Content will be removed from public view, we will handle your personal information in accordance with our Privacy Policy, and any active premium subscription must be cancelled separately through your App Store account settings.</p>
-        <h4>15.2 Termination by Us</h4>
-        <p>We may suspend or terminate your account at any time, with or without notice, if you breach any provision of these Terms, we reasonably believe you have engaged in fraudulent, abusive, or unlawful activity, your account has been inactive for an extended period, continued provision of the service is no longer commercially viable, or we are required to do so by law.</p>
-        <h4>15.3 Effect of Termination</h4>
-        <p>Upon termination, your right to access and use the App will immediately cease. Sections of these Terms that by their nature should survive termination will continue to apply.</p>
-
-        <h3>16. Limitation of Liability and Indemnity</h3>
-        <h4>16.1 Disclaimer of Warranties</h4>
-        <p>To the maximum extent permitted by applicable law, the App is provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis, without warranties of any kind, whether express, implied, or statutory.</p>
-        <h4>16.2 Limitation of Liability</h4>
-        <p>To the maximum extent permitted by applicable law, Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;), his employees, agents, and affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive damages. Our total aggregate liability for any claims arising out of or relating to these Terms or your use of the App shall not exceed the total amount you have paid to us (if any) in the twelve (12) months immediately preceding the event giving rise to the claim.</p>
-        <h4>16.3 Australian Consumer Law</h4>
-        <p>Nothing in these Terms excludes, restricts, or modifies any consumer guarantee, right, or remedy conferred by the Competition and Consumer Act 2010 (Cth) (including the Australian Consumer Law) or any other applicable law that cannot be excluded, restricted, or modified by agreement.</p>
-        <h4>16.4 Indemnification</h4>
-        <p>You agree to indemnify, defend, and hold harmless Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;) from and against any claims, liabilities, damages, losses, costs, and expenses arising out of or in connection with your use of the App, your User Content, your violation of these Terms, or your violation of any applicable law or the rights of any third party.</p>
-
-        <h3>17. Changes to These Terms</h3>
-        <p>We reserve the right to modify these Terms at any time. When we make changes, we will update the &ldquo;Last Updated&rdquo; date, notify you of material changes through an in-app notification or other reasonable means, and where required by law, seek your explicit consent before changes take effect. Your continued use of the App after changes are posted constitutes your acceptance of the revised Terms.</p>
-
-        <h3>18. Dispute Resolution</h3>
-        <h4>18.1 Informal Resolution</h4>
-        <p>Before commencing any formal legal proceedings, you agree to first contact us at <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a> and attempt to resolve the dispute informally. We will make good faith efforts to resolve any dispute within thirty (30) days of receiving your written notice.</p>
-        <h4>18.2 Governing Law and Jurisdiction</h4>
-        <p>These Terms are governed by and construed in accordance with the laws of the State of Victoria, Australia. You irrevocably submit to the exclusive jurisdiction of the courts of Victoria.</p>
-        <h4>18.3 International Users</h4>
-        <p>If you access the App from outside Australia, you do so at your own risk and are responsible for compliance with the laws of your jurisdiction.</p>
-
-        <h3>19. General Provisions</h3>
-        <h4>19.1 Entire Agreement</h4>
-        <p>These Terms, together with our Privacy Policy and Disclaimer, and any supplementary terms for specific features or contests, constitute the entire agreement between you and Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;) regarding your use of the App.</p>
-        <h4>19.2 Severability</h4>
-        <p>If any provision of these Terms is found to be invalid, illegal, or unenforceable, that provision shall be modified to the minimum extent necessary to make it valid, or if modification is not possible, severed. The remaining provisions will continue in full force and effect.</p>
-        <h4>19.3 Waiver</h4>
-        <p>Our failure to exercise or enforce any right or provision of these Terms shall not constitute a waiver of that right or provision.</p>
-        <h4>19.4 Assignment</h4>
-        <p>You may not assign or transfer your rights or obligations under these Terms without our prior written consent. We may assign our rights and obligations under these Terms without restriction.</p>
-        <h4>19.5 No Agency</h4>
-        <p>Nothing in these Terms creates any partnership, joint venture, agency, franchise, or employment relationship.</p>
-
-        <div class="contact-block">
-          <h4>Contact Us</h4>
-          <p><strong>Goodshots Basketball</strong></p>
-          <p>ABN: 60 641 616 792</p>
-          <p>Email: <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a></p>
-        </div>
-      `
-    },
-
-    disclaimer: {
-      eyebrow: 'Legal',
-      title: 'Disclaimer',
-      updated: 'Last updated: April 2026',
-      entity: `<strong>Operated by:</strong> Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;)<br><strong>ABN:</strong> 60 641 616 792<br><strong>Email:</strong> <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a>`,
-      intro: `This Disclaimer (&ldquo;Disclaimer&rdquo;) applies to your use of the Goodshots mobile application (&ldquo;the App&rdquo;), operated by Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;) (ABN 60 641 616 792). By accessing or using the App, you acknowledge that you have read, understood, and agree to the terms of this Disclaimer. This Disclaimer should be read in conjunction with our Privacy Policy and Terms of Use.`,
-      body: `
-        <h3>1. General Information Only</h3>
-        <p>The App is a social media platform for basketball enthusiasts. All content, features, and information provided through the App are for general informational and entertainment purposes only. Nothing in the App constitutes:</p>
-        <ul>
-          <li>Professional sporting, coaching, or athletic training advice</li>
-          <li>Medical, health, or fitness advice</li>
-          <li>Legal, financial, or professional advice of any kind</li>
-        </ul>
-        <p>You should seek appropriate professional advice before acting on any information obtained through the App.</p>
-
-        <h3>2. User-Generated Content</h3>
-        <p>The App allows users to upload, share, and interact with user-generated content, including but not limited to photographs, videos, statistics, and comments. We do not:</p>
-        <ul>
-          <li>Endorse, verify, or guarantee the accuracy, completeness, or reliability of any user-generated content</li>
-          <li>Accept responsibility for the views, opinions, or claims expressed by users</li>
-          <li>Guarantee that any user profiles, statistics, or claimed achievements are accurate or truthful</li>
-        </ul>
-        <p>You rely on user-generated content at your own risk. We reserve the right, but are not obligated, to remove content that violates our Terms of Use.</p>
-
-        <h3>3. Ranking System and Automated Decisions</h3>
-        <p>The App features a point-based ranking system and leaderboards that are generated algorithmically. You acknowledge and agree that:</p>
-        <ul>
-          <li>Rankings, points, and leaderboard positions are calculated by an automated algorithm and may not accurately reflect a user&rsquo;s true skill, ability, or performance level</li>
-          <li>We do not guarantee the accuracy, fairness, or completeness of the ranking system</li>
-          <li>Rankings should not be relied upon for scouting, recruitment, selection, or any consequential decisions regarding a player&rsquo;s sporting career</li>
-          <li>The algorithm may be updated, modified, or recalibrated at any time without prior notice</li>
-        </ul>
-        <p>For information about how automated decisions are made and your rights in relation to them, please refer to our Privacy Policy.</p>
-
-        <h3>4. Player Verification</h3>
-        <p>The App may offer a player verification feature. Verification indicates only that a user has completed our verification process. It does not constitute:</p>
-        <ul>
-          <li>An endorsement or certification of a user&rsquo;s identity, skill level, or character</li>
-          <li>A guarantee that the verified user&rsquo;s profile information is accurate or complete</li>
-          <li>A professional accreditation, scouting assessment, or talent evaluation of any kind</li>
-        </ul>
-
-        <h3>5. Third-Party Links and Services</h3>
-        <p>The App may contain links to third-party websites, services, or resources that are not owned or controlled by us. Unless expressly stated otherwise, such as in connection with official partnerships, sponsorships, or collaborations, we:</p>
-        <ul>
-          <li>Have no control over, and assume no responsibility for, the content, privacy practices, or policies of any third-party websites or services</li>
-          <li>Do not endorse or make any representations about third-party websites, services, or any information, software, or other products or materials found there</li>
-        </ul>
-        <p>Where we do engage in official partnerships or collaborations with third parties, any endorsement or association will be clearly identified. Even in such cases, your interactions with that third party&rsquo;s products, services, or platforms remain governed by their own terms and policies, and we accept no liability for their actions, omissions, or practices.</p>
-        <p>Your interactions with third-party services are governed solely by that third party&rsquo;s terms and policies.</p>
-
-        <h3>6. No Guarantee of Availability</h3>
-        <p>The App is provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis. We do not warrant that:</p>
-        <ul>
-          <li>The App will be uninterrupted, secure, or error-free</li>
-          <li>Any defects or errors will be corrected in a timely manner</li>
-          <li>The App or the servers that make it available are free of viruses or other harmful components</li>
-          <li>User data, content, or rankings will be preserved in the event of a system failure or outage</li>
-        </ul>
-
-        <h3>7. Limitation of Liability</h3>
-        <p>To the maximum extent permitted by applicable law, including the Australian Consumer Law (Schedule 2 of the Competition and Consumer Act 2010 (Cth)):</p>
-        <ul>
-          <li>Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;), his employees, agents, and affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of or in connection with your use of, or inability to use, the App</li>
-          <li>Our total aggregate liability for any claims arising from or related to the App shall not exceed the amount you have paid to us (if any) in the twelve (12) months preceding the claim</li>
-        </ul>
-        <div class="legal-note"><em>Nothing in this Disclaimer excludes, restricts, or modifies any consumer guarantee, right, or remedy conferred on you by the Competition and Consumer Act 2010 (Cth) or any other applicable law that cannot be excluded, restricted, or modified by agreement.</em></div>
-
-        <h3>8. Age Restriction</h3>
-        <p>The App is intended for users aged 16 years and over. By using the App, you represent and warrant that you are at least 16 years of age. If you are under 16, you must not access or use the App. We reserve the right to terminate accounts where we reasonably believe the user does not meet this age requirement.</p>
-
-        <h3>9. Intellectual Property</h3>
-        <p>The Goodshots name, logo, branding, and all original content within the App (excluding user-generated content) are the intellectual property of Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;). You may not reproduce, distribute, or create derivative works from our intellectual property without our prior written consent.</p>
-        <p>User-generated content remains the property of the respective user, subject to the licence granted to us under our Terms of Use.</p>
-
-        <h3>10. Governing Law</h3>
-        <p>This Disclaimer is governed by and construed in accordance with the laws of the State of Victoria, Australia. You irrevocably submit to the exclusive jurisdiction of the courts of Victoria and any courts that may hear appeals from those courts in respect of any proceedings relating to this Disclaimer.</p>
-
-        <h3>11. Changes to This Disclaimer</h3>
-        <p>We may update this Disclaimer from time to time. Any changes will be effective when we post the revised Disclaimer within the App. Your continued use of the App after any changes constitutes your acceptance of the updated Disclaimer. We encourage you to review this Disclaimer periodically.</p>
-
-        <h3>12. Contact Us</h3>
-        <p>If you have any questions or concerns about this Disclaimer, please contact us at:</p>
-
-        <div class="contact-block">
-          <h4>Goodshots Basketball</h4>
-          <p>ABN: 60 641 616 792</p>
-          <p>Email: <a href="mailto:goodshots.basketball@gmail.com">goodshots.basketball@gmail.com</a></p>
-        </div>
-      `
-    }
-  };
-
+  // ============ LEGAL ============
+  // The legal documents live in privacy.html / terms.html / disclaimer.html and
+  // nowhere else. They used to be duplicated into a modal from this file, which
+  // drifted to an older revision than the pages themselves — so the same link
+  // text could show two different versions of the Terms. Kept as a redirect so
+  // any older openLegal(...) call still reaches the real document.
   function openLegal(type) {
-    const data = legalContent[type];
-    const c = document.getElementById('legalContent');
-    c.innerHTML = `
-      <div class="legal-eyebrow">${data.eyebrow}</div>
-      <h2>${data.title}</h2>
-      <div class="updated">${data.updated}</div>
-      <div class="legal-entity">${data.entity}</div>
-      <div class="intro">${data.intro}</div>
-      ${data.body}
-    `;
-    document.getElementById('legalOverlay').classList.add('show');
-    document.querySelector('.legal-scroll').scrollTop = 0;
-    document.body.style.overflow = 'hidden';
+    const allowed = { privacy: 1, terms: 1, disclaimer: 1 };
+    window.location.href = (allowed[type] ? type : 'privacy') + '.html';
   }
 
-  function closeLegal() {
-    document.getElementById('legalOverlay').classList.remove('show');
-    document.body.style.overflow = '';
-  }
+  // Retained so the Escape handler below never throws; the overlay it used to
+  // close no longer exists.
+  function closeLegal() {}
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeLegal();
