@@ -352,7 +352,7 @@
 <main class="legal-content">
   <div class="legal-eyebrow">Legal</div>
   <h1>Privacy Policy</h1>
-  <div class="updated">Last updated: May 2026</div>
+  <div class="updated">Last updated: August 2026</div>
   <div class="legal-entity">
     <strong>Operated by:</strong> Ramadhan Jacob (trading as &ldquo;Goodshots Basketball&rdquo;)<br>
     <strong>ABN:</strong> 60 641 616 792<br>
@@ -390,7 +390,7 @@
     <li>Email address</li>
     <li>Password (securely hashed using industry-standard methods &mdash; we never store or have access to your password in plain text)</li>
     <li>Payment details (processed securely by our authorised third-party payment processors &mdash; we do not store your credit card or payment card details on our systems)</li>
-    <li>Identity verification documents (used solely for age verification and player status verification purposes, and securely deleted after verification is complete)</li>
+    <li>Identity and eligibility verification documents (used solely to confirm that you are eligible for a verified competition leaderboard &mdash; for example college, professional, Big V, or under-20 status &mdash; and retained only for the period your verified status remains valid, as described in Section 8)</li>
     <li>Basketball-related activity, including match results, competition participation, and ranking data</li>
     <li>Photos, videos, and other user-generated content you choose to upload</li>
     <li>Communications you send to us, including support enquiries and feedback</li>
@@ -402,9 +402,9 @@
     <li>IP address (which may be used to approximate your general location)</li>
     <li>Usage and interaction data (such as features accessed, pages viewed, and session duration)</li>
     <li>Location data (only if you have enabled location services on your device &mdash; you may disable this at any time through your device settings)</li>
-    <li>Error reports, crash data, and diagnostic information, collected through our error monitoring provider (Sentry) to help us identify and resolve technical issues</li>
-    <li>Session replay data, including mouse movements, clicks, scrolling, navigation patterns, console logs, and network requests, captured by Sentry&rsquo;s Session Replay feature. Sensitive text content and media are masked or blocked by default to protect your information. This data is used solely to diagnose bugs and improve user experience, and is retained by Sentry for a limited period before being deleted. For more information, see <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry&rsquo;s Privacy Policy</a>.</li>
+    <li>Error reports, crash data, and diagnostic information, recorded in our own database when the App encounters a fault, to help us identify and resolve technical issues</li>
   </ul>
+  <p>We do not use session replay, screen recording, or third-party behavioural tracking software. We do not track your activity across other apps or websites.</p>
   <h3>4.3 Information from Other Users</h3>
   <p>We may receive limited information about you from other users of the Platform, for example through:</p>
   <ul>
@@ -417,7 +417,7 @@
   <p>Under the Privacy Act 1988 (Cth), certain categories of personal information are classified as &ldquo;sensitive information&rdquo; and attract additional protections. These categories include biometric data, racial or ethnic origin, health information, and related matters.</p>
   <p>Some data we collect may be considered sensitive, including:</p>
   <ul>
-    <li>Identity verification documents (such as a driver&rsquo;s licence, passport, or proof of age card), which may contain photographs or other identifying information. These documents are collected solely for the purpose of age verification.</li>
+    <li>Identity and eligibility verification documents (such as a team roster, league registration, box score, or proof of age card), which may contain photographs or other identifying information. These documents are collected solely to confirm your eligibility for a verified competition leaderboard.</li>
     <li>Media content (photos and videos) that identifies individuals.</li>
   </ul>
   <p>We only collect sensitive information where you have provided consent and where the collection is reasonably necessary to provide our services. We do not collect health information, biometric data, racial or ethnic origin data, or any other category of sensitive information beyond what is listed above.</p>
@@ -452,12 +452,12 @@
   <h3>7.2 Service Providers and Data Processors</h3>
   <p>We engage trusted third-party service providers to help us operate and support the Platform. These providers act as data processors on our behalf and include:</p>
   <ul>
-    <li>Backend infrastructure and application hosting providers (including Base44)</li>
-    <li>Cloud storage and database providers</li>
-    <li>Payment processors</li>
-    <li>Analytics tools</li>
-    <li>Error monitoring and session replay providers (including Sentry), which help us detect, diagnose, and resolve technical issues with the Platform</li>
-    <li>Email and marketing communication providers (including MailerLite), which we use to manage our waitlist and send transactional or marketing communications where you have consented to receive them</li>
+    <li>Backend infrastructure, database, authentication, and file storage (Supabase). This is where your account, posts, media, and verification documents are stored.</li>
+    <li>Subscription and purchase management (RevenueCat), together with the Apple App Store and Google Play Store, which process the payment itself. We never receive or store your card details.</li>
+    <li>Automated content moderation (Anthropic). Photos and videos are checked before upload &mdash; see Section 12.2.</li>
+    <li>Push notification delivery (Expo), used to send the alerts you have enabled on your device.</li>
+    <li>Email delivery (Resend), used for sign-in codes and account or moderation notices.</li>
+    <li>Email and marketing communication providers (including MailerLite), which we use to manage our waitlist and send marketing communications where you have consented to receive them</li>
   </ul>
   <p>These providers may store and process your personal information on our behalf. They are contractually required to follow our instructions, implement appropriate security measures, and handle your information in accordance with applicable privacy laws.</p>
   <h3>7.3 Legal Disclosure</h3>
@@ -468,6 +468,8 @@
   <h2>8. Data Retention</h2>
   <p>We retain your personal information only for as long as is reasonably necessary to fulfil the purposes for which it was collected. Your personal information is retained for as long as you maintain an active account on the Platform. If you choose to delete your account, all personal data associated with your account will be permanently deleted from our active systems.</p>
   <p>Following account deletion, certain data may be retained for a limited period where required by law, for the resolution of disputes, or in secure system backups and logs (purged in accordance with our retention schedule and in any event no longer than 12 months after account deletion).</p>
+  <p><strong>Verification documents.</strong> Where you submit a document to qualify for a verified competition leaderboard, we retain it for as long as that verified status remains valid (currently twelve months from approval), so that we can substantiate the decision if it is questioned. It is deleted when you delete your account. You may ask us to delete a verification document sooner; doing so will end the verified status it supports.</p>
+  <p><strong>Moderation records.</strong> Where content is removed, we keep a record of the removal and the reason. This is retained after the content itself is gone so that repeat breaches can be identified and so we can answer any challenge to the decision.</p>
 
   <h2>9. Security</h2>
   <p>We take the security of your personal information seriously and have implemented a range of technical and organisational measures to safeguard it. These include:</p>
@@ -486,14 +488,23 @@
   <h2>11. User Safety and Content Responsibility</h2>
   <p>The Platform allows users to upload, share, and interact with user-generated content. You are responsible for ensuring that you have the right to share any content you upload, your content does not infringe the rights of any third party, your content does not include harmful, abusive, defamatory, obscene, or unlawful material, and you comply with all applicable laws and our Terms of Service.</p>
 
-  <h2>12. Automated Decision-Making and Rankings</h2>
+  <h2>12. Automated Decision-Making</h2>
+  <h3>12.1 Rankings</h3>
   <p>The Platform uses automated systems, including our point-based ranking algorithm, to calculate player rankings, match results, and leaderboard positions. While these rankings may affect your experience on the Platform, they are based on objective performance data and do not involve profiling based on personal characteristics. If you believe that an automated decision has produced an inaccurate result, you may contact us to request a review.</p>
+  <h3>12.2 Automated Content Moderation</h3>
+  <p>To keep the Platform safe for a community that includes minors, photos and videos are automatically checked before they are uploaded. A reduced-size copy of the image (or, for videos, a small number of sampled frames) is sent to our automated moderation provider, Anthropic, which assesses whether it contains nudity, sexual content, or graphic violence. If the check fails, the upload is refused and the file is never stored on our systems.</p>
+  <p>Text you write &mdash; captions, comments, display names, bios, and league names &mdash; is also automatically screened against a list of prohibited terms before it is saved.</p>
+  <p>These checks are made by software, without a person reviewing them first. If your content is wrongly blocked or removed, you may contact us and a person will review the decision. You have the right not to be subject to a decision based solely on automated processing that produces legal or similarly significant effects, and we will honour that right on request.</p>
+  <h3>12.3 Content Removal</h3>
+  <p>Where we remove a post you have published, we will notify you by email at the address registered to your account, tell you the category of rule the content breached, and give you a means to contest the decision. See Section 6.5 of our Terms &amp; Conditions.</p>
 
   <h2>13. Children and Age Requirements</h2>
   <p>The Platform is intended for users aged 16 years and over. We do not knowingly collect personal information from individuals under the age of 16. If you are under 16, you are not permitted to create an account or use the Platform. If we become aware that we have collected personal information from an individual under the age of 16 without appropriate authorisation, we will take reasonable steps to delete that information as soon as practicable.</p>
 
   <h2>14. International Data Transfers</h2>
-  <p>While providing our services, your personal information may be transferred to and processed in countries other than Australia, including by service providers such as Base44. In accordance with Australian Privacy Principle 8, before disclosing personal information to an overseas recipient, we take reasonable steps to ensure that the recipient does not breach the Australian Privacy Principles in relation to that information.</p>
+  <p>Your personal information is stored and processed outside Australia. Our database, file storage, and authentication are hosted by Supabase in the Asia Pacific (Seoul) region, in the Republic of Korea. This includes your account details, posts, uploaded photos and videos, and any verification documents you submit.</p>
+  <p>Other service providers named in Section 7.2 may also process your information overseas, including in the United States.</p>
+  <p>In accordance with Australian Privacy Principle 8, before disclosing personal information to an overseas recipient, we take reasonable steps to ensure that the recipient does not breach the Australian Privacy Principles in relation to that information. Where you are located in the European Economic Area or the United Kingdom, transfers are made on the basis of appropriate safeguards, including our providers&rsquo; standard contractual clauses.</p>
 
   <h2>15. Your Rights</h2>
   <p>You have the right to:</p>
